@@ -1,0 +1,14 @@
+/Users/apple/My-C#-Projects/CodeGym6/bin/Debug/net10.0/CodeGym6
+/Users/apple/My-C#-Projects/CodeGym6/bin/Debug/net10.0/CodeGym6.deps.json
+/Users/apple/My-C#-Projects/CodeGym6/bin/Debug/net10.0/CodeGym6.runtimeconfig.json
+/Users/apple/My-C#-Projects/CodeGym6/bin/Debug/net10.0/CodeGym6.dll
+/Users/apple/My-C#-Projects/CodeGym6/bin/Debug/net10.0/CodeGym6.pdb
+/Users/apple/My-C#-Projects/CodeGym6/obj/Debug/net10.0/CodeGym6.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/My-C#-Projects/CodeGym6/obj/Debug/net10.0/CodeGym6.AssemblyInfoInputs.cache
+/Users/apple/My-C#-Projects/CodeGym6/obj/Debug/net10.0/CodeGym6.AssemblyInfo.cs
+/Users/apple/My-C#-Projects/CodeGym6/obj/Debug/net10.0/CodeGym6.csproj.CoreCompileInputs.cache
+/Users/apple/My-C#-Projects/CodeGym6/obj/Debug/net10.0/CodeGym6.dll
+/Users/apple/My-C#-Projects/CodeGym6/obj/Debug/net10.0/refint/CodeGym6.dll
+/Users/apple/My-C#-Projects/CodeGym6/obj/Debug/net10.0/CodeGym6.pdb
+/Users/apple/My-C#-Projects/CodeGym6/obj/Debug/net10.0/CodeGym6.genruntimeconfig.cache
+/Users/apple/My-C#-Projects/CodeGym6/obj/Debug/net10.0/ref/CodeGym6.dll
